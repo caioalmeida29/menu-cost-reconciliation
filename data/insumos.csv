@@ -1,0 +1,28 @@
+id,insumo,embalagem_qtd,embalagem_unidade,preco_embalagem,data_cotacao
+I01,Arroz arbóreo,1,kg,32.00,2026-09-03
+I02,Cogumelo fresco,500,g,24.00,2026-09-03
+I03,Cebola,1,kg,6.00,2026-09-03
+I04,Manteiga,500,g,22.00,2026-09-03
+I05,Queijo parmesão,1,kg,89.00,2026-09-03
+I06,Vinho branco seco,750,ml,36.00,2026-09-03
+I07,Peito de frango,1,kg,21.00,2026-09-03
+I08,Batata,1,kg,5.50,2026-09-03
+I09,Leite integral,1,L,5.20,2026-09-03
+I10,Azeite,500,ml,38.00,2026-09-03
+I11,Sal,1,kg,2.40,2026-09-03
+I12,Cenoura,1,kg,4.80,2026-09-03
+I13,Salsão,1,kg,9.00,2026-09-03
+I14,Espaguete seco,500,g,9.90,2026-09-03
+I15,Tomate pelado (lata),400,g,7.60,2026-09-03
+I16,Alho,1,kg,28.00,2026-09-03
+I17,Ovo,12,un,15.60,2026-09-03
+I18,Farinha de trigo,1,kg,5.90,2026-09-03
+I19,Açúcar,1,kg,4.90,2026-09-03
+I20,Chocolate meio amargo,1,kg,62.00,2026-09-03
+I21,Creme de leite,1,L,18.00,2026-09-03
+I22,Salmão,1,kg,79.00,2026-09-03
+I23,Limão,1,kg,6.50,2026-09-03
+I24,Rúcula,1,kg,,
+I25,Pimenta-do-reino,100,g,9.00,2026-09-03
+I26,Alcaparra,100,g,0,2026-09-03
+I27,Berinjela,1,kg,7.00,2026-09-03

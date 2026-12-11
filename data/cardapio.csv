@@ -1,0 +1,13 @@
+prato_id,prato,categoria,preco_venda,status
+D01,Risoto de cogumelos,Principais,68.00,a_venda
+D02,Frango grelhado com purê,Principais,54.00,a_venda
+D03,Espaguete ao sugo,Massas,46.00,a_venda
+D04,Salmão com molho de alcaparras,Principais,89.00,a_venda
+D05,Salada de rúcula com parmesão,Entradas,36.00,a_venda
+D06,Bolo de chocolate com calda,Sobremesas,29.00,a_venda
+D07,Berinjela à parmegiana,Principais,52.00,a_venda
+D08,Sopa de legumes,Entradas,32.00,a_venda
+D09,Torta de limão,Sobremesas,27.00,fora_de_venda
+D10,Creme de cogumelos,Entradas,38.00,a_venda
+D11,Espaguete alho e óleo,Massas,42.00,a_venda
+D12,Mousse de chocolate,Sobremesas,26.00,a_venda

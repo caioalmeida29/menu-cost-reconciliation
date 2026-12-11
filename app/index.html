@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custos Confiáveis | reconciliação do cardápio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">CC</div>
+  <div>
+    <h1>Custos Confiáveis</h1>
+    <div class="sub" id="sub-restaurante">Reconciliação do custo do cardápio em camadas</div>
+  </div>
+  <span class="selo">demonstração com dados fictícios</span>
+</header>
+
+<main class="conteudo">
+
+  <div class="cenario" role="tablist" aria-label="Cenário">
+    <button class="aba ativa" data-cenario="atual" role="tab" aria-selected="true">Base como está</button>
+    <button class="aba" data-cenario="erroFabricado" role="tab" aria-selected="false">Com erro fabricado</button>
+  </div>
+  <div class="aviso" id="aviso-cenario" hidden></div>
+
+  <section class="faixa-topo">
+    <div class="cartao kpi">
+      <div class="kpi-rotulo">Cardápio ao centavo</div>
+      <div class="kpi-valor"><span id="kpi-ok"></span><span class="kpi-total">/<span id="kpi-total"></span></span></div>
+      <div class="kpi-desc">pratos à venda com ficha, custo batendo com o recálculo independente (tolerância de R$ 0,01) e nenhum insumo sem custo confiável</div>
+      <div class="barra-status" id="barra-status"></div>
+      <div class="legenda" id="legenda"></div>
+      <div class="kpi-extra" id="kpi-extra"></div>
+    </div>
+    <div class="cartao camadas">
+      <h2>Camadas de verificação</h2>
+      <ol id="lista-camadas"></ol>
+    </div>
+  </section>
+
+  <section class="grade">
+    <div class="cartao">
+      <div class="cab-cartao">
+        <h2>Pratos à venda</h2>
+        <span class="dica-cab">toque num prato para ver a árvore de custo</span>
+      </div>
+      <div class="tabela-rolagem">
+        <table class="tabela" id="tabela-pratos">
+          <thead><tr>
+            <th>Prato</th><th class="num">Registrado</th><th class="num">Recalculado</th>
+            <th class="num">Dif.</th><th class="num">CMV</th><th>Status</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <aside class="cartao painel-arvore" id="painel-arvore" aria-live="polite"></aside>
+  </section>
+
+  <section class="grade-baixo">
+    <div class="cartao">
+      <h2>Lista única de pendências</h2>
+      <p class="descricao">Uma linha por causa, com quem destrava. Nada é corrigido automaticamente: cada item se resolve na fonte.</p>
+      <div id="lista-pendencias"></div>
+    </div>
+    <div class="coluna">
+      <div class="cartao">
+        <h2>Furos</h2>
+        <p class="descricao">Não é erro de conta: é custo que ainda não existe. A conta fecha, o custo não.</p>
+        <div id="lista-furos"></div>
+      </div>
+      <div class="cartao">
+        <h2>Caça-drift</h2>
+        <p class="descricao">Custo digitado em vez de calculado. Se já descolou é drift; se bate hoje é risco.</p>
+        <div id="lista-drift"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cartao contraprova">
+    <h2>Contraprova</h2>
+    <p class="descricao">Toda checagem precisa conseguir falhar. Casos que têm que passar e casos fabricados que têm que falhar, rodados numa cópia da base.</p>
+    <div class="tabela-rolagem">
+      <table class="tabela" id="tabela-contraprova">
+        <thead><tr><th>Caso</th><th>Esperado</th><th>Obtido</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    Reconstrução demonstrativa com dados 100% fictícios. Os números deste painel são gerados pelo motor em Python
+    (<code>python -m custos --exportar-app app/data.js</code>); o painel só mostra, não recalcula.
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
