@@ -1,5 +1,7 @@
 # Custos Confiáveis: reconciliação do custo do cardápio em camadas
 
+[![testes](https://github.com/caioalmeida29/menu-cost-reconciliation/actions/workflows/testes.yml/badge.svg)](https://github.com/caioalmeida29/menu-cost-reconciliation/actions/workflows/testes.yml)
+
 Motor que recalcula do zero o custo de cada prato do cardápio, a partir do
 preço de compra dos insumos, e confere esse número contra o que está escrito
 nas fichas técnicas. A conferência acontece em camadas, cada uma capaz de
